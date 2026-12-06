@@ -3,7 +3,7 @@
 **Portfolio project by Vannetta Haney** — finance-specific prompts, golden reference answers, failure-mode analysis, and rubric design. All examples are synthetic.
 
 ## Purpose
-Show the skills used in AI-assisted finance workflows: specifying a task, defining a verifiable reference answer (often called a *golden*), identifying hallucinations or arithmetic failures, and establishing a human review process.
+Show the skills used in finance review workflows: specifying a task, defining a verifiable reference answer (often called a *golden*), identifying hallucinations or arithmetic failures, and establishing a human review process.
 
 ## Contents
 - `golden_dataset.json` — four synthetic FP&A tasks with prompts, reference answers, required facts, and common failure modes.
