@@ -1,6 +1,6 @@
 """Transparent deterministic checks for synthetic AI golden examples.
 Run: python ai-evaluation/evaluate.py
-This checks reference fixture consistency, not LLM quality or human approval.
+This checks reference fixture consistency, not model quality or human approval.
 """
 import json
 from pathlib import Path
