@@ -24,7 +24,7 @@ What this package does:
 - Connects each new answer to the existing local Heart/MuseTalk renderer. Mouth
   movement is generated for that answer. Eye and head/neck motion uses the approved
   source animation; it is not a new eye-contact or emotional-reaction system.
-- Keeps OpenAI API costs and paid GPU hosting out of this local conversation path.
+- Keeps API costs and paid GPU hosting out of this local conversation path.
 - Verifies file hashes before installing. Modified existing files are kept and
   setup stops instead of overwriting them.
 
