@@ -17,7 +17,7 @@ assets, finance calculations, microphone input and information entry are retaine
 2. In LM Studio, load a chat/instruct model compatible with the Mac’s memory.
    Open its Developer tab and start the local server on port `1234`. Keep it
    bound to localhost. The model may require a one-time download. Model quality
-   determines answer quality; this launcher does not turn a small model into ChatGPT.
+   determines answer quality; this launcher does not turn a small model into a large commercial one.
 3. In Terminal, run the script from the downloaded project. For the previously
    used folder layout, the command is:
 
