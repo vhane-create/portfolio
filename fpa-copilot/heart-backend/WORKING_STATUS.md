@@ -19,7 +19,7 @@
 
 New speech uses the local CPU Kokoro model. Matching mouth motion requires the local MuseTalk Python environment, Apple GPU and mounted USB. The successful render used float16, batch size 1, GPU high watermark 0.7 and low watermark 0.5. New replies take minutes to generate; real-time conversation is not implemented. Audio-only mode has no synchronized mouth animation. Stop ends playback/polling; an in-progress render can finish in the background.
 
-The optional `live-backend` OpenAI service requires an API key and access token. It is separate from the working encyclopedia/finance/Heart flow and is not yet verified or deployed as part of it. GitHub Pages only serves static content; public generation needs separate hosting.
+The optional `live-backend` model service requires an API key and access token. It is separate from the working encyclopedia/finance/Heart flow and is not yet verified or deployed as part of it. GitHub Pages only serves static content; public generation needs separate hosting.
 
 ## Features limited or not implemented
 
