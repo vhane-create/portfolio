@@ -48,4 +48,4 @@ This case applies concepts from the **Financial Reporting Specialization, Univer
 
 There is no entity-level income tax, sales tax, dividends, comprehensive income or multi-currency accounting in the case. Current profit is shown separately in equity before a formal closing entry. This memo describes the baseline only; changed estimates update the interactive page, journal export and Excel workbook calculations.
 
-Portfolio direction: Vannetta Haney. Implementation developed with Codex assistance.
+Portfolio direction: Vannetta Haney.

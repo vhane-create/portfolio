@@ -39,6 +39,6 @@ Checks assert independent expected baseline balances, all 128 combinations of th
 - [Financial Reporting Specialization — University of Illinois Urbana-Champaign](https://www.coursera.org/account/accomplishments/specialization/JCRHAUSJIDLP), October 2026.
 - [Cost Accounting Specialization — Technical University of Munich](https://www.coursera.org/account/accomplishments/specialization/3TIK9IM7G333), October 2026.
 
-All company names, transactions, source identifiers and financial amounts in this case are fictional. Portfolio direction: Vannetta Haney. Model, workbook and web implementation developed with Codex assistance.
+All company names, transactions, source identifiers and financial amounts in this case are fictional. Portfolio direction: Vannetta Haney.
 
 Workbook formulas were evaluated and tested in the generating spreadsheet engine. Native desktop Excel was not available for an additional application-level check. The workbook includes standard scalar Excel formulas and no external links.
