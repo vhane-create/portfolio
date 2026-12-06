@@ -1,4 +1,4 @@
-# AI Evaluation & Prompt Engineering Lab
+# Evaluation & Rubric Design Lab
 
 **Portfolio project by Vannetta Haney** — finance-specific prompts, golden reference answers, failure-mode analysis, and rubric design. All examples are synthetic.
 
@@ -23,4 +23,4 @@ python ai-evaluation/evaluate.py
 5. Revise prompts and rerun on a held-out test set.
 6. Track false positives, false negatives, and reviewer agreement before making reliability claims.
 
-**Important:** These are authored *reference examples*, not independently approved gold standards. The script verifies fixture integrity only; it does **not** grade a model, certify an answer, or prove production AI performance. No proprietary Mercor tasks, customer data, or confidential materials are included.
+**Important:** These are authored *reference examples*, not independently approved gold standards. The script verifies fixture integrity only; it does **not** grade a model, certify an answer, or prove production performance. No proprietary Mercor tasks, customer data, or confidential materials are included.
