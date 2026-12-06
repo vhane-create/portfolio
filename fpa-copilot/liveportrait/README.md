@@ -10,7 +10,7 @@ Code and portable workflow checks passed in a Linux workspace; **installation an
 
 ## On your Mac: exact steps
 
-Use the updated files in this repository, not the scripts in the earlier downloaded ZIP. Open **Terminal** or the VS Code terminal on your Mac; no remote access or administrator password needs to be sent to ChatGPT.
+Use the updated files in this repository, not the scripts in the earlier downloaded ZIP. Open **Terminal** or the VS Code terminal on your Mac; no remote access or administrator password needs to be shared.
 
 1. Install Apple's Command Line Tools if needed:
    ```sh
