@@ -8,7 +8,7 @@ Explore how appointment volume, average service price, per-visit supplies, and f
 
 ## Direction and implementation
 
-Vannetta Haney selected the business use case, supplied the Springfield, Missouri and Springfield, Illinois locations, and requested a practical portfolio project. Codex implemented the interface, model, validation, export, and tests. Further user review can guide future changes.
+Vannetta Haney selected the business use case, supplied the Springfield, Missouri and Springfield, Illinois locations, and requested a practical portfolio project. Further user review can guide future changes.
 
 ## Model
 
