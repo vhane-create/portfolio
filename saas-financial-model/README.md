@@ -1,6 +1,6 @@
 # SaaS Growth & Retention Model
 
-Personal portfolio simulation for Vannetta Haney, built with Codex assistance. All business data and assumptions are invented; these are not employer or client outcomes.
+Personal portfolio simulation for Vannetta Haney. All business data and assumptions are invented; these are not employer or client outcomes.
 
 ## Business question
 
@@ -65,4 +65,4 @@ Definitions reference: [Stripe, Essential SaaS Metrics](https://stripe.com/resou
 
 ## Portfolio description
 
-SaaS financial-modeling simulation with a 24-month forecast, scenario planning, MRR/ARR bridge, cohort retention, acquisition unit economics and cash forecasting; built with Codex assistance.
+SaaS financial-modeling simulation with a 24-month forecast, scenario planning, MRR/ARR bridge, cohort retention, acquisition unit economics and cash forecasting.
