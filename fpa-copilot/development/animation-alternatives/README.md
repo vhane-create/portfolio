@@ -8,7 +8,7 @@ The public portfolio tour has not been replaced or changed by this work.
 - A two-second internal mouth-rendering check completed with all 60 faces detected. This is a technical check, not a replacement tour scene.
 - The entire 30-second source conclusion is preserved. Its original body, camera and environment are retained; only the speaking face region is repainted from the exact af_heart recording. The resulting MP4 is a review candidate, not a live question session or a claim of perfect visual synchronization.
 - Qwen2.5-1.5B-Instruct actually answered creator, NPV/IRR and profit/cash-flow questions locally. Recorded timings were about 10–22 seconds per answer under concurrent rendering load. This is an evaluation, not broad financial validation.
-- The 0.5B model was rejected after factual and persona failures. The 1.5B model also needed an explicit free-time identity guard. Do not silently promote either raw model to production or claim ChatGPT-level quality.
+- The 0.5B model was rejected after factual and persona failures. The 1.5B model also needed an explicit free-time identity guard. Do not silently promote either raw model to production or claim commercial-grade quality.
 - The five-minute controller has 11 passing tests. The candidate streaming adapter has four passing browser-interface tests and four server token tests, using mocks. These tests do not establish a working external avatar stream.
 
 ## Offline rendering route
