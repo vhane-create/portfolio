@@ -13,7 +13,7 @@ Apply the training in the [Accounting Close & Financial Reporting flagship](http
 
 [View portfolio](https://vhane-create.github.io/portfolio/) · [Excel and SQL case study](https://vhane-create.github.io/portfolio/finance-projects.html) · [Scenario dashboard](https://vhane-create.github.io/portfolio/salon-dashboard/)
 
-Senior FP&A and strategic finance professional focused on financial modeling, budgeting, forecasting, variance analysis, and business performance. My technical toolkit includes **advanced Excel, SQL, Python, Power BI, and Codex-assisted analytical workflows**. I use financial models, reproducible data checks, dashboards, and scenario analysis to support business decisions. This repository contains documented personal simulations and technical work samples; it does not represent confidential employer deliverables.
+Senior FP&A and strategic finance professional focused on financial modeling, budgeting, forecasting, variance analysis, and business performance. My technical toolkit includes **advanced Excel, SQL, Python, and Power BI**. I use financial models, reproducible data checks, dashboards, and scenario analysis to support business decisions. This repository contains documented personal simulations and technical work samples; it does not represent confidential employer deliverables.
 
 ## Portfolio opening: meet ARIA
 
@@ -47,7 +47,6 @@ My completed Coursera specializations span FP&A, financial modeling, corporate r
 - **Advanced Excel:** financial statements, financial models, formula auditing, scenario analysis, dashboards, and reconciliation.
 - **SQL and Python:** data extraction, transformations, validation, repeatable analysis, and quantitative workflows.
 - **Power BI and business intelligence:** KPI reporting, visualization, dashboard design, and financial storytelling.
-- **Codex and AI-assisted workflows:** coding and analytical assistance with independently verified calculations, assumptions, and outputs.
 - **Corporate finance:** cost accounting, working capital and cash management, financial risk, and strategic decision support.
 
 ## Excel for Business — Featured Capability
@@ -60,7 +59,7 @@ Start with the [Excel budget-versus-actual case study](https://vhane-create.gith
 
 [Explore the live investment model](https://vhane-create.github.io/portfolio/npv-irr-model/) · [Download Excel](npv-irr-model/Vannetta_Haney_NPV_IRR_Financial_Model.xlsx) · [Methods, assumptions and tests](npv-irr-model/README.md)
 
-A simulated five-year operating investment connects revenue, margin, taxes, capex and working capital to NPV, IRR, year-end payback and a profitability index. The Excel workbook includes a native two-input sensitivity table. The base case produces $63,697 NPV and 14.8% IRR at a 12% hurdle; the downside produces negative NPV. Interactive assumptions, cash flow charts and CSV export let reviewers inspect the logic. Personal portfolio simulation using fictional inputs, with Codex assistance.
+A simulated five-year operating investment connects revenue, margin, taxes, capex and working capital to NPV, IRR, year-end payback and a profitability index. The Excel workbook includes a native two-input sensitivity table. The base case produces $63,697 NPV and 14.8% IRR at a 12% hurdle; the downside produces negative NPV. Interactive assumptions, cash flow charts and CSV export let reviewers inspect the logic. Personal portfolio simulation using fictional inputs.
 
 ## Technical Projects
 
@@ -209,7 +208,7 @@ The specialization and certificate lists expand as additional credentials are co
 
 ## Project direction and implementation
 
-I selected the portfolio content and business use cases, reviewed results, and directed revisions. Codex assisted with implementation and verification. These samples demonstrate financial reasoning, model review, and project direction; they do not claim machine-learning forecasting capability.
+I selected the portfolio content and business use cases and reviewed the results. These samples demonstrate financial reasoning, model review, and project direction; they do not claim machine-learning forecasting capability.
 
 ## Repository layout
 
