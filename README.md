@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/brand/vannetta-haney-precision.png" width="620" alt="Vannetta Haney — Strategy, Analytics, AI"></p>
+<p align="center"><img src="assets/brand/vannetta-haney-precision.png" width="620" alt="Vannetta Haney — Strategy and Analytics"></p>
 
 ## Selected Accounting & Finance Training
 
@@ -17,7 +17,7 @@ Senior FP&A and strategic finance professional focused on financial modeling, bu
 
 ## Portfolio opening: meet ARIA
 
-**Amara Renée Imani Alexandria — ARIA for short.** Her nickname comes from her initials: **A**mara **R**enée **I**mani **A**lexandria. She is an AI model prototype created by **Vannetta Haney**.
+**Amara Renée Imani Alexandria — ARIA for short.** Her nickname comes from her initials: **A**mara **R**enée **I**mani **A**lexandria. She is a digital guide prototype created by **Vannetta Haney**.
 
 [ARIA welcome page](https://vhane-create.github.io/portfolio/) · [Full portfolio](https://vhane-create.github.io/portfolio/portfolio.html) · [Narrated tour](https://vhane-create.github.io/portfolio/fpa-copilot/employer-tour/)
 
