@@ -7,10 +7,9 @@ from pydantic import BaseModel, Field
 from typing import Literal
 from openai import AsyncOpenAI, AuthenticationError, RateLimitError
 app=FastAPI(title="ARIA Finance AI")
-# Exact origins only: retain the original portfolio and the approved private ARIA review.
+# Exact origins only: the portfolio site.
 ALLOWED_ORIGINS = list(dict.fromkeys([
     os.getenv("ALLOWED_ORIGIN", "https://vhane-create.github.io"),
-    "https://aria-mic-approach-review.jovialcurry10.chatgpt.site",
 ]))
 app.add_middleware(CORSMiddleware,allow_origins=ALLOWED_ORIGINS,allow_methods=["GET","POST"],allow_headers=["Content-Type","Authorization"])
 DATA=[("Operations",690000,710000),("Technology",260000,278000),("Sales",465000,485000),("Finance",275000,275000)]

@@ -1,13 +1,13 @@
 # ARIA public reasoning backend
 
-This service supplies text answers through the OpenAI Responses API. It does not generate Heart audio, facial animation, or full-body movement. Those are separate integrations.
+This service supplies text answers through a model provider's API. It does not generate Heart audio, facial animation, or full-body movement. Those are separate integrations.
 
-The public `/ask` endpoint does not require a visitor access code. The OpenAI key stays in the server environment. Browser pages must never contain an API key.
+The public `/ask` endpoint does not require a visitor access code. The API key stays in the server environment. Browser pages must never contain an API key.
 
 Configuration:
 
 - `OPENAI_API_KEY`: required, stored as a Render secret environment variable.
-- `OPENAI_MODEL`: defaults to `gpt-4.1-mini`.
+- `OPENAI_MODEL`: optional model-name override.
 - `ALLOWED_ORIGIN`: defaults to `https://vhane-create.github.io`.
 - `ENABLE_WEB_SEARCH`: optional; enables the existing company-mode search path.
 

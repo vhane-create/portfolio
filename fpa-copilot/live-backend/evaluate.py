@@ -1,4 +1,4 @@
-"""Opt-in real OpenAI evaluation: billable API calls, no fake results."""
+"""Opt-in real model evaluation: billable API calls, no fake results."""
 import asyncio,os,json
 from openai import AsyncOpenAI
 from app import facts
