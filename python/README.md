@@ -12,4 +12,3 @@ A reproducible, **standard-library-only Python** companion to the Excel and SQL 
 
 **Data provenance:** Entirely simulated portfolio figures, not real company, client, or salon financial data. No external dependencies or credentials required.
 
-**Codex workflow:** This project is suitable for AI-assisted refactoring, test generation, and documentation review. All generated calculations should be checked against the documented Excel and SQL baseline; this repository does not assert an unverified tool execution history.
