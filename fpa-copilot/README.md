@@ -60,7 +60,7 @@ Target project directory: `fpa-copilot/`
 
 ## Optional API-based reasoning
 
-The separate `live-backend/` folder contains a FastAPI/OpenAI demonstration. It needs `OPENAI_API_KEY`, `DEMO_ACCESS_TOKEN` (at least 24 characters), a deployed backend and configured origin. Read its own README. Do not put keys into HTML, GitHub or this ZIP. That backend is not connected to the working Heart preview and was not acceptance-tested with a real API call.
+The separate `live-backend/` folder contains a FastAPI demonstration. It needs `OPENAI_API_KEY`, `DEMO_ACCESS_TOKEN` (at least 24 characters), a deployed backend and configured origin. Read its own README. Do not put keys into HTML, GitHub or this ZIP. That backend is not connected to the working Heart preview and was not acceptance-tested with a real API call.
 
 ## Files and dependencies
 

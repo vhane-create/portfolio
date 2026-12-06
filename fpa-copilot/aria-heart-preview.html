@@ -23,7 +23,7 @@ async function ask(){
   else if(reasoningURL){
    const url=new URL(reasoningURL,location.href);
    if(url.protocol!=="https:"&&!(url.protocol==="http:"&&["127.0.0.1","localhost"].includes(url.hostname)))throw Error("Conversation service requires HTTPS");
-   if(!reasoningAccessCode)reasoningAccessCode=window.prompt("Enter your ARIA conversation access code (not an OpenAI API key).")||'';
+   if(!reasoningAccessCode)reasoningAccessCode=window.prompt("Enter your ARIA conversation access code (not an API key).")||'';
    if(!reasoningAccessCode)throw Error("Conversation access code required");
    reasoningController=new AbortController();
    const timeout=setTimeout(()=>reasoningController?.abort(),35000);

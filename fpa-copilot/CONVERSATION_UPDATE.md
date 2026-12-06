@@ -15,9 +15,9 @@ This is a limited deterministic conversation layer, not unrestricted AI reasonin
 
 ## Optional reasoning connection
 
-The existing `live-backend/app.py` now accepts up to 20 user/assistant history messages. It forwards that history with the current question to the Responses API using `store=False`. It does not retain shared chat history. Official reference: https://developers.openai.com/api/docs/guides/conversation-state
+The existing `live-backend/app.py` now accepts up to 20 user/assistant history messages. It forwards that history with the current question to the model provider using `store=False`. It does not retain shared chat history.
 
-Deploy and configure the existing backend before setting `meta[name="aria-reasoning-url"]` in either page to its HTTPS base URL. Its default is empty, so no model requests occur by default. Each page prompts for a restricted demo access code when first needed; Clear removes it from memory. Never enter an OpenAI API key into the page. Keep `OPENAI_API_KEY` and `DEMO_ACCESS_TOKEN` in backend environment variables, and set `ALLOWED_ORIGIN` for the page's origin. The existing shared demo access code is for controlled demonstrations, not multi-user production authentication.
+Deploy and configure the existing backend before setting `meta[name="aria-reasoning-url"]` in either page to its HTTPS base URL. Its default is empty, so no model requests occur by default. Each page prompts for a restricted demo access code when first needed; Clear removes it from memory. Never enter an API key into the page. Keep `OPENAI_API_KEY` and `DEMO_ACCESS_TOKEN` in backend environment variables, and set `ALLOWED_ORIGIN` for the page's origin. The existing shared demo access code is for controlled demonstrations, not multi-user production authentication.
 
 In finance mode the model may now explain supplied figures and concepts, rather than always being forced into the synthetic department dataset. The dataset remains available when explicitly requested. The deterministic browser calculator handles the supported arithmetic cases before any model request.
 

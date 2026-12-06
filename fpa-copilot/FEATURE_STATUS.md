@@ -16,7 +16,7 @@ Verified working version: October 28, 2026. This report separates direct user ac
 | Department FP&A example and materiality slider | Existing deterministic engine retained and tested | Synthetic sample data; `index.html` |
 | Financial modeling, budgeting, forecasting, scenarios and strategic analysis | Implemented as explanatory topic responses | No automatic spreadsheet, integrated financial model or company forecast builder |
 | Company/general research | Wikipedia reference lookup implemented | Requires network; packaging does not establish current data accuracy or endpoint availability |
-| Arbitrary AI reasoning | Optional OpenAI backend source included | Requires `OPENAI_API_KEY`, secret demo token and backend deployment; not connected to or verified in the working Heart page |
+| Arbitrary AI reasoning | Optional model-provider backend source included | Requires `OPENAI_API_KEY`, secret demo token and backend deployment; not connected to or verified in the working Heart page |
 | Microphone recognition | Browser implementation retained | Browser/service permission dependent; not separately verified in final acceptance |
 | Stop/mute/replay controls | Implemented; syntax and service checks completed | Stop ends playback/polling; an existing render can finish in background |
 | Instant real-time streaming conversation | Not implemented | Videos render before playback |
