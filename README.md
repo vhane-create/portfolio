@@ -227,7 +227,7 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 
 ## Current résumé
 
-**Current résumé: Senior Financial Analyst v8.8 (December 2026, with cover letter).** [Download the current résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
+**Current résumés: v8.8 (December 2026).** [Download the master résumé](resumes/Netta_Master_Resume.pdf?v=8.8-10yr) · [Download the Senior Financial Analyst résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
 
 - [Previous Senior FP&A résumé — ARCHIVED, not current](resumes/Vannetta_Haney_Senior_FPA_Analyst_Resume.pdf)
 
