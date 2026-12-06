@@ -4,7 +4,7 @@
 
 ## Investment decision
 
-Evaluate a fictional five-year operating automation investment using incremental unlevered cash flow. The project demonstrates investment appraisal, financial modeling, scenario analysis and capital allocation. It is a personal portfolio simulation with Codex-assisted implementation, not an employer deliverable or an earned certification.
+Evaluate a fictional five-year operating automation investment using incremental unlevered cash flow. The project demonstrates investment appraisal, financial modeling, scenario analysis and capital allocation. It is a personal portfolio simulation, not an employer deliverable or an earned certification.
 
 The base case commits $750,000 of initial capital expenditure and $52,000 of initial working capital. At a 12% annual hurdle rate, modeled NPV is **$63,697**, IRR is **14.8%**, and undiscounted cash is recovered at the end of Year 4. The initial cash outlay is $802,000, not just the capex amount.
 
