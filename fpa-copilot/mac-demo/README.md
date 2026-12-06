@@ -5,7 +5,7 @@ remote audit before another installation is requested. Actual neural rendering,
 lip timing, eye/head movement and response delay still need the configured Mac.
 
 This local launcher serves the current approved ARIA interface and routes broad
-questions to LM Studio on the same Mac. It needs no OpenAI API key or paid cloud
+questions to LM Studio on the same Mac. It needs no paid API key or cloud
 GPU. The local facial renderer uses Kokoro `af_heart`; approved
 assets, finance calculations, microphone input and information entry are retained.
 
