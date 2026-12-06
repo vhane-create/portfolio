@@ -30,6 +30,6 @@ Should a hypothetical enterprise approve a capital expansion? This **simulated i
 This is an **illustrative, deterministic project-level model**, not a complete three-statement forecast, valuation opinion, probability distribution, Monte Carlo model, or real corporate case. It excludes financing, debt tax shields, salvage value, tax-loss carryforwards, and detailed capex maintenance. The cash tax calculation is simplified. Stress-case NPV is not a statistical risk metric. The in-app audit checks the annual FCF bridge, not every possible input combination.
 
 ## Technology
-Self-contained HTML, CSS, and JavaScript; no external dependencies. Browser interactivity is coded in JavaScript. The portfolio also contains separate Python and SQL examples. Codex-assisted work can be described as part of a broader development workflow, but this source file is not evidence that any particular coding agent ran.
+Self-contained HTML, CSS, and JavaScript; no external dependencies. Browser interactivity is coded in JavaScript. The portfolio also contains separate Python and SQL examples.
 
 All inputs and company details are **simulated** and contain no confidential employer data.
