@@ -2,7 +2,7 @@
 ## Management brief
 Vannetta Haney | Enterprise healthcare finance portfolio | November 2026 | USD
 
-Meridian Care Network is fictional. All financial data, documents and population figures are simulated. This project was directed by Vannetta Haney and developed with Codex assistance. It demonstrates a reviewable bookkeeping workflow; it is not a claim of past employer results.
+Meridian Care Network is fictional. All financial data, documents and population figures are simulated. This project was directed by Vannetta Haney. It demonstrates a reviewable bookkeeping workflow; it is not a claim of past employer results.
 
 ## Network and scope
 The case models 480 locations in four regions, 5,000 employees, 2.4 million annual unique patients, 300,000 November unique patients and 400,000 November encounters. These are distinct population assumptions, not a patient-level database. A person can have several encounters. Annual unique patients cannot be computed by adding monthly unique counts. Financial records are summarized posting batches and four aggregate receivable pools. No real health or patient data is used.

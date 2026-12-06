@@ -37,4 +37,4 @@ The base case has $21.55M income before tax, $45.15M ending cash, $135.05M asset
 Downloadable CSV files are labeled baseline. Browser export buttons reflect active assumptions and selected adjustment groups. Printing includes all workspace panels. Inputs do not persist after a reload.
 
 ## Attribution
-Project direction: Vannetta Haney. Web, model and documentation developed with Codex assistance. All company names and financial evidence are fictional. This is an illustrative portfolio case, not employer results or audited financial reporting.
+Project direction: Vannetta Haney. All company names and financial evidence are fictional. This is an illustrative portfolio case, not employer results or audited financial reporting.
