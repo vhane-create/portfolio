@@ -42,4 +42,4 @@ This is an interactive **operating-statement sensitivity**, not a complete three
 - [Enterprise FP&A Command Center](../enterprise-fpa/)
 - [Investment Decision Lab](../decision-lab/)
 - [FP&A Copilot](../fpa-copilot/)
-- [AI Evaluation](../ai-evaluation/)
+- [Evaluation Lab](../ai-evaluation/)
