@@ -2,7 +2,7 @@
 
 Optional basic text reasoning runs on the visitor's device through WebLLM and Qwen2.5-0.5B-Instruct. Heart speech uses the existing fixed af_heart voice. ARIA's approved full-body portrait is unchanged.
 
-Select Voice & controls, then Download and use free AI. Model loading is opt-in and requires WebGPU and roughly 1 GB graphics memory, plus memory for the browser and Heart. Model downloads need internet and storage. This small model is not equivalent to ChatGPT and has not been validated for enterprise financial decisions.
+Select Voice & controls, then Download and use free AI. Model loading is opt-in and requires WebGPU and roughly 1 GB graphics memory, plus memory for the browser and Heart. Model downloads need internet and storage. This small model is not equivalent to large commercial models and has not been validated for enterprise financial decisions.
 
 In selected free mode, questions are not sent to the paid reasoning API. Loading or generation failures do not silently fall back to the cloud. Supplied text is limited to 4,000 characters; recent history plus the question and supplied text must fit a smaller context. Limits are explicit rather than silently dropping information. Deterministic finance calculations remain available.
 
