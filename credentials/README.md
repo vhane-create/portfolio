@@ -11,6 +11,7 @@ Source: verified credential record and signed-in completion account. Each creden
 358 recorded credential and training completions; 38 digital badges in the [combined Credly wallet](https://www.credly.com/users/vannetta-haney.38db4d76) (including seven previously recorded imports). The November 4 register below is a historical selection, not the current total.
 
 - **[ProSight Financial Association (BAI & RMA)](https://www.prosightfa.org/)** — Student Member, approved December 29, 2026; current term through August 31, 2027.
+- **[The Institute of Internal Auditors (IIA)](https://www.theiia.org/)** — Approved student program affiliation, December 29, 2026; internal audit, governance, risk and controls development.
 - **[Agile New Product Development for Manufacturers](https://www.linkedin.com/learning/certificates/f294c1e929f8b37d1f4c1787a498eaaa5960588b3646bdac72a109ae51769440)** — LinkedIn Learning via University of Illinois Springfield; completed December 23, 2026.
 - **NSLS, UIS chapter — Orientation and Leadership Training Certificate (FOL 101-1)** — issued April 5, 2026.
 
@@ -20,7 +21,9 @@ Source: verified credential record and signed-in completion account. Each creden
 - **Fire Prevention Principles** — Certificate of Completion | December 2011.
 - **Vehicle/Machinery Operations** — Certificate of Completion | May 2012.
 - **Technical Rescue Awareness** — Certificate of Completion | July 2012.
-- **Building Construction (Technical)** — Technical education | 2011.
+- **Building Construction for Firefighters (FST 207)** — Lincoln Land Community College · completed academic coursework, 3 credits | December 2012.
+
+The expanded master credentials PDF includes 358 individually explained credential records, each with practical tasks and career relevance.
 
 ### Newly issued badges — December 29, 2026
 

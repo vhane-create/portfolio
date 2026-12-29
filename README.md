@@ -199,7 +199,7 @@ Completed learning credentials are listed separately from employment and persona
 - **Fire Prevention Principles** — Lincoln Land Community College · Certificate of Completion | DEC 2011.
 - **Vehicle/Machinery Operations** — Lincoln Land Community College · Certificate of Completion | MAY 2012.
 - **Technical Rescue Awareness** — Lincoln Land Community College · Certificate of Completion | JUL 2012.
-- **Building Construction (Technical)** — Lincoln Land Community College · Technical education | 2011.
+- **Building Construction for Firefighters (FST 207)** — Lincoln Land Community College · completed academic coursework, 3 credits | December 2012.
 
 The specialization and certificate lists expand as additional credentials are completed and verified.
 
@@ -229,6 +229,7 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 ## Professional affiliations
 
 - **ProSight Financial Association (BAI & RMA)** — Student Member, December 2026–Present. Financial services, risk management and professional development. [Official association website](https://www.prosightfa.org/).
+- **[The Institute of Internal Auditors (IIA)](https://www.theiia.org/)** — Approved student program affiliation, December 29, 2026; internal audit, governance, risk and controls development.
 - **Association for Supply Chain Management (ASCM)** — Professional Member.
 - **University of Illinois Springfield chapter, NSLS** — member; Orientation and Leadership Training Certificate (April 5, 2026).
 
@@ -238,7 +239,7 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 
 ## Current résumé
 
-**Current résumés: v8.8 (December 2026).** [Download the master résumé](resumes/Netta_Master_Resume.pdf?v=8.8-10yr) · [Download the Senior Financial Analyst résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
+**Updated master résumé (December 29, 2026).** Expanded master résumé: 21 career and practical development profiles, 128 individually explained skills and 358 credential record explanations, with client, patient, finance, AI and technology experience. [Download the master résumé](resumes/Netta_Master_Resume.pdf?v=8.8-10yr) · [Download the Senior Financial Analyst résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
 
 - [Previous Senior FP&A résumé — ARCHIVED, not current](resumes/Vannetta_Haney_Senior_FPA_Analyst_Resume.pdf)
 
