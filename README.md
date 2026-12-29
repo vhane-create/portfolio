@@ -225,9 +225,15 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 
 
 
-## Professional recognition
+## Professional affiliations
 
-**Influential Women — December 2026** · Published professional profile and leadership interview. [View official Influential Women profile](https://influentialwomen.com/connect/vannetta-haney).
+- **ProSight Financial Association (BAI & RMA)** — Student Member, December 2026–Present. Financial services, risk management and professional development. [Official association website](https://www.prosightfa.org/).
+- **Association for Supply Chain Management (ASCM)** — Professional Member.
+- **University of Illinois Springfield chapter, NSLS** — member; Orientation and Leadership Training Certificate (April 5, 2026).
+
+**UIS professional learning:** [Agile New Product Development for Manufacturers](https://www.linkedin.com/learning/certificates/f294c1e929f8b37d1f4c1787a498eaaa5960588b3646bdac72a109ae51769440) — LinkedIn Learning, accessed through UIS; completed December 23, 2026.
+
+**Current credential record:** 358 credential and training completions, 38 combined Credly badges as of December 29, 2026. [View combined wallet](https://www.credly.com/users/vannetta-haney.38db4d76).
 
 ## Current résumé
 

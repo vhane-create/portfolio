@@ -6,6 +6,34 @@ Vannetta Haney · Updated November 4, 2026
 
 Source: verified credential record and signed-in completion account. Each credential includes an official verification link and a locally served QR code.
 
+## December 29, 2026 — current record
+
+358 recorded credential and training completions; 38 digital badges in the [combined Credly wallet](https://www.credly.com/users/vannetta-haney.38db4d76) (including seven previously recorded imports). The November 4 register below is a historical selection, not the current total.
+
+- **[ProSight Financial Association (BAI & RMA)](https://www.prosightfa.org/)** — Student Member, approved December 29, 2026; current term through August 31, 2027.
+- **[Agile New Product Development for Manufacturers](https://www.linkedin.com/learning/certificates/f294c1e929f8b37d1f4c1787a498eaaa5960588b3646bdac72a109ae51769440)** — LinkedIn Learning via University of Illinois Springfield; completed December 23, 2026.
+- **NSLS, UIS chapter — Orientation and Leadership Training Certificate (FOL 101-1)** — issued April 5, 2026.
+
+### Newly issued badges — December 29, 2026
+
+- [Artificial Intelligence Essentials V2](https://www.credly.com/go/xhqu4Zs5QyKaFn24rW1rRw)
+- [Building Generative AI-Powered Applications with Python](https://www.credly.com/go/26BVTXKV8m1YuEeGS4m1MQ)
+- [Excel Essentials for Data Analytics](https://www.credly.com/go/2DjMkitF0DriiFsaqJv38w)
+- [Generative AI Essentials](https://www.credly.com/go/1TGb9SvGo0trIq8hRBQGCg)
+- [Generative AI: Prompt Engineering](https://www.credly.com/go/E9rHQhNfD6ja1xtpCe4KcA)
+- [Python Project for AI and Application Development](https://www.credly.com/go/PvOMqDgHsG52vVPHjoZTNw)
+- [Python for Data Science and AI](https://www.credly.com/go/9R7Bg1c6KyRVdJMsUw4I3Q)
+- [Google AI Fundamentals](https://www.credly.com/go/QR4Hd24ELdEcKSt0bOcjjQ)
+- [Google AI for App Building](https://www.credly.com/go/iBhrv3iUcX87H3iHIF6Zvg)
+- [Google AI for App Deployment](https://www.credly.com/go/wcmk3oUq2bh1okoKYaipjg)
+- [Google AI for Brainstorming and Planning](https://www.credly.com/go/sCg4mSG8iV8oXrguaomgiQ)
+- [Google AI for Content Creation](https://www.credly.com/go/xjl5rK5T0rhX8MNViJV1nw)
+- [Google AI for Research and Insights](https://www.credly.com/go/BVLM3jKxPcRX8NLyaIo2AQ)
+- [Google AI for Writing and Communicating](https://www.credly.com/go/2BB2kFVIcuuPn4A8fc3llA)
+- [Google Business Intelligence Professional Certificate (v2)](https://www.credly.com/go/e6MTnupdXg2rctuPUmNNLg)
+- [Google Project Management Certificate (v1)](https://www.credly.com/go/JJ7OT9wiiZXjaA0BZiXTOQ)
+- [SAP Business Analyst Professional Certificate](https://www.credly.com/go/XjOh81iojYCMtNIKCmI2rg)
+
 ## Specializations
 
 | Credential | Issuer | Completed | Credential ID |
