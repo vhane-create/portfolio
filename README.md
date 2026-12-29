@@ -199,6 +199,7 @@ Completed learning credentials are listed separately from employment and persona
 - **Fire Prevention Principles** — Lincoln Land Community College · Certificate of Completion | DEC 2011.
 - **Vehicle/Machinery Operations** — Lincoln Land Community College · Certificate of Completion | MAY 2012.
 - **Technical Rescue Awareness** — Lincoln Land Community College · Certificate of Completion | JUL 2012.
+- **Building Construction (Technical)** — Lincoln Land Community College · Technical education | 2011.
 
 The specialization and certificate lists expand as additional credentials are completed and verified.
 

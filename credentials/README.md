@@ -14,6 +14,14 @@ Source: verified credential record and signed-in completion account. Each creden
 - **[Agile New Product Development for Manufacturers](https://www.linkedin.com/learning/certificates/f294c1e929f8b37d1f4c1787a498eaaa5960588b3646bdac72a109ae51769440)** — LinkedIn Learning via University of Illinois Springfield; completed December 23, 2026.
 - **NSLS, UIS chapter — Orientation and Leadership Training Certificate (FOL 101-1)** — issued April 5, 2026.
 
+### Lincoln Land Community College — academic certificates and technical education
+
+- **Emergency Medical Tech-Basic** — Certificate of Completion | May 2011.
+- **Fire Prevention Principles** — Certificate of Completion | December 2011.
+- **Vehicle/Machinery Operations** — Certificate of Completion | May 2012.
+- **Technical Rescue Awareness** — Certificate of Completion | July 2012.
+- **Building Construction (Technical)** — Technical education | 2011.
+
 ### Newly issued badges — December 29, 2026
 
 - [Artificial Intelligence Essentials V2](https://www.credly.com/go/xhqu4Zs5QyKaFn24rW1rRw)
