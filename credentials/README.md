@@ -23,7 +23,7 @@ Source: verified credential record and signed-in completion account. Each creden
 - **Technical Rescue Awareness** — Certificate of Completion | July 2012.
 - **Building Construction for Firefighters (FST 207)** — Lincoln Land Community College · completed academic coursework, 3 credits | December 2012.
 
-The expanded master credentials PDF includes 358 individually explained credential records, each with practical tasks and career relevance. All 17 newly issued badge records were reconciled; IIA student membership was confirmed December 29, 2026.
+The expanded master credentials PDF includes 358 individually explained credential records, each with practical tasks and career relevance. All 17 newly issued badge records were reconciled; IIA student membership was confirmed December 29, 2026. Credentialed advanced Microsoft Excel (Macquarie University), Intuit QuickBooks Level 1 and business accounting, tax forms, financial statements and advanced computer skills are highlighted with concrete application examples.
 
 ### Newly issued badges — December 29, 2026
 
