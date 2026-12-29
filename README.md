@@ -229,7 +229,7 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 ## Professional affiliations
 
 - **ProSight Financial Association (BAI & RMA)** — Student Member, December 2026–Present. Financial services, risk management and professional development. [Official association website](https://www.prosightfa.org/).
-- **[The Institute of Internal Auditors (IIA)](https://www.theiia.org/)** — Approved student program affiliation, December 29, 2026; internal audit, governance, risk and controls development.
+- **[The Institute of Internal Auditors (IIA)](https://www.theiia.org/)** — Student Member, December 29, 2026; internal audit, governance, risk and controls development.
 - **Association for Supply Chain Management (ASCM)** — Professional Member.
 - **University of Illinois Springfield chapter, NSLS** — member; Orientation and Leadership Training Certificate (April 5, 2026).
 
@@ -239,7 +239,7 @@ The website uses GitHub Pages. Static pages can be opened in a browser; the fina
 
 ## Current résumé
 
-**Updated master résumé (December 29, 2026).** Expanded master résumé: 21 career and practical development profiles, 128 individually explained skills and 358 credential record explanations, with client, patient, finance, AI and technology experience. [Download the master résumé](resumes/Netta_Master_Resume.pdf?v=8.8-10yr) · [Download the Senior Financial Analyst résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
+**Updated master résumé (December 29, 2026).** Expanded master résumé: 21 career and practical development profiles, 128 individually explained skills and 358 credential record explanations, with client, patient, finance, AI and technology experience. Detailed system-use audit covers every role, including emergency-service technology and credential recheck. [Download the master résumé](resumes/Netta_Master_Resume.pdf?v=8.8-10yr) · [Download the Senior Financial Analyst résumé](resumes/Netta_FinCV.pdf?v=8.8-10yr).
 
 - [Previous Senior FP&A résumé — ARCHIVED, not current](resumes/Vannetta_Haney_Senior_FPA_Analyst_Resume.pdf)
 
